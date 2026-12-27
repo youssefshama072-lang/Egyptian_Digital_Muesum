@@ -1,0 +1,1236 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="المتحف المصري الرقمي: موسوعة تاريخية وثقافية وسياحية عن مصر.">
+    <meta name="theme-color" content="#101010">
+
+    <title>المتحف المصري الرقمي | اكتشف مصر</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header class="header" id="top">
+
+    <a href="#home" class="logo">
+        <span>𓂀</span>
+        <div>
+            <h2>المتحف المصري الرقمي</h2>
+            <small>Egyptian Digital Museum</small>
+        </div>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" type="button"
+            aria-label="فتح القائمة" aria-expanded="false">
+        ☰
+    </button>
+
+    <nav class="navbar" id="navbar">
+        <a href="#home">الرئيسية</a>
+        <a href="#figures">الشخصيات</a>
+        <a href="#history">التاريخ</a>
+        <a href="#tourism">السياحة</a>
+        <a href="#food">المأكولات</a>
+        <a href="#projects">المشروعات</a>
+        <a href="#revolutions">الأحداث الوطنية</a>
+        <a href="#comparison">مقارنة الآثار</a>
+        <a href="#symbols">الرموز الفرعونية</a>
+    </nav>
+
+    <div class="header-tools">
+        <button id="themeToggle" class="tool-btn" type="button"
+                aria-label="تغيير المظهر">
+            ☀
+        </button>
+    </div>
+
+</header>
+
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <span class="hero-label">
+            اكتشف حضارة عمرها آلاف السنين
+        </span>
+
+        <h1>
+            <span>أهلاً بك في</span>
+            <span>المتحف المصري الرقمي</span>
+        </h1>
+
+        <p>
+            رحلة استثنائية بين صفحات التاريخ المصري،
+            من أسرار الحضارة القديمة إلى إنجازات مصر الحديثة.
+            اكتشف الشخصيات والمعالم والتراث والثقافة المصرية.
+        </p>
+
+        <a href="#explore" class="main-btn">
+            ابدأ رحلتك الآن ←
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= INTRO ================= -->
+<section class="intro" id="explore">
+
+    <span class="section-label">EGYPTIAN CIVILIZATION</span>
+
+    <h2>مصر... حكاية حضارة لا تنتهي</h2>
+
+    <p>
+        مصر واحدة من أقدم مراكز الحضارة الإنسانية.
+        شهدت أرضها نشأة الدولة المركزية، وازدهار العمارة والعلوم والفنون،
+        وتعاقب حضارات وثقافات متعددة.
+        في هذا المتحف نستكشف تاريخها وتراثها ومعالمها وشخصياتها
+        التي تركت بصمتها في العالم.
+    </p>
+
+</section>
+
+
+<!-- ================= QUICK TOOLS ================= -->
+<section class="quick-tools">
+
+    <div class="quick-tools-heading">
+        <span class="section-label">EXPLORE MORE</span>
+        <h2>اكتشف المتحف</h2>
+        <p>استخدم الأدوات للوصول إلى المعلومات التي تبحث عنها.</p>
+    </div>
+
+    <div class="museum-tools">
+
+        <div class="search-box">
+            <input type="search" id="siteSearch"
+                   placeholder="ابحث في المتحف..."
+                   aria-label="البحث في المتحف">
+
+            <button id="searchButton" type="button"
+                    aria-label="بحث">⌕</button>
+        </div>
+
+        <button class="tool-action" id="showFavorites" type="button">
+            ☆ <span>المفضلة</span>
+        </button>
+
+        <button class="tool-action" id="showAllCards" type="button">
+            ◈ <span>عرض الكل</span>
+        </button>
+
+    </div>
+
+    <p id="searchStatus" class="search-status" aria-live="polite"></p>
+
+</section>
+
+
+<main class="categories">
+
+
+<!-- ================= الشخصيات ================= -->
+<section class="category-section" id="figures">
+
+    <div class="section-heading">
+        <div>
+            <span class="section-label">GREAT EGYPTIANS</span>
+            <h2>شخصيات صنعت التاريخ</h2>
+            <p>تعرف على الحكام والعلماء والمفكرين والفنانين.</p>
+        </div>
+        <span class="heading-icon">♛</span>
+    </div>
+
+    <div class="cards">
+
+        <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Templo_de_Rams%C3%A9s_II,_Abu_Simbel,_Egipto,_2022-04-02,_DD_03.jpg?width=900"
+                 alt="معبد رمسيس الثاني في أبو سمبل" loading="lazy">
+            <div class="card-content">
+                <h3>الملك رمسيس الثاني</h3>
+                <p>أحد أشهر ملوك الأسرة التاسعة عشرة، ارتبط اسمه بمعابد ضخمة مثل أبو سمبل.</p>
+                <button class="details-btn" data-title="الملك رمسيس الثاني"
+                    data-content="ينتمي رمسيس الثاني إلى الأسرة التاسعة عشرة من الدولة الحديثة. حكم مصر لفترة طويلة في القرن الثالث عشر قبل الميلاد. ارتبط عهده بمشروعات معمارية كبرى، منها معبدا أبو سمبل والرامسيوم. كما خاض معركة قادش مع الحيثيين، وانتهت العلاقات بين الطرفين لاحقاً بمعاهدة سلام.">
+                    اقرأ السيرة كاملة ←
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Bust_of_Hatshepsut_at_%C3%84gyptisches_Museum_Berlin.jpg?width=900"
+                 alt="تمثال رأس الملكة حتشبسوت" loading="lazy">
+            <div class="card-content">
+                <h3>الملكة حتشبسوت</h3>
+                <p>من أبرز النساء اللاتي حكمن مصر، واشتهرت بمعبدها الجنائزي في الدير البحري.</p>
+                <button class="details-btn" data-title="الملكة حتشبسوت"
+                    data-content="حتشبسوت من ملوك الأسرة الثامنة عشرة في الدولة الحديثة. تولت الحكم في القرن الخامس عشر قبل الميلاد. اهتمت بالتجارة والعمارة، ومن أشهر إنجازاتها بعثة بلاد بونت التجارية ومعبدها الجنائزي بالدير البحري في الأقصر.">
+                    اقرأ السيرة كاملة ←
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ahmed_Zewail_(2010).jpg?width=700"
+                 alt="العالم المصري أحمد زويل" loading="lazy">
+            <div class="card-content">
+                <h3>الدكتور أحمد زويل</h3>
+                <p>عالم كيمياء مصري حصل على جائزة نوبل في الكيمياء عام 1999.</p>
+                <button class="details-btn" data-title="الدكتور أحمد زويل"
+                    data-content="وُلد أحمد زويل عام 1946 بمدينة دمنهور. درس الكيمياء في جامعة الإسكندرية، ثم سافر إلى الولايات المتحدة لاستكمال أبحاثه العلمية. قدم إسهامات رائدة في دراسة التفاعلات الكيميائية باستخدام تقنية الفيمتو ثانية. حصل على جائزة نوبل في الكيمياء عام 1999، وتوفي عام 2016.">
+                    اقرأ السيرة كاملة ←
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Saladin_Soldan_d%27Egypte_(BM_1879,1213.302).jpg?width=900"
+                 alt="رسم تاريخي لصلاح الدين الأيوبي" loading="lazy">
+            <div class="card-content">
+                <h3>صلاح الدين الأيوبي</h3>
+                <p>قائد ارتبط اسمه بتاريخ مصر والشام والحروب الصليبية.</p>
+                <button class="details-btn" data-title="صلاح الدين الأيوبي"
+                    data-content="وُلد صلاح الدين يوسف بن أيوب في تكريت عام 1137 أو 1138 تقريباً. أصبح حاكماً لمصر سنة 1171 وأسّس الدولة الأيوبية. اشتهر بدوره في توحيد مصر وأجزاء من بلاد الشام، وبقيادته في معركة حطين واستعادة القدس سنة 1187.">
+                    اقرأ السيرة كاملة ←
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Naguib_Mahfouz_HR.jpg?width=700"
+                 alt="الأديب المصري نجيب محفوظ" loading="lazy">
+            <div class="card-content">
+                <h3>نجيب محفوظ</h3>
+                <p>أديب مصري وأول عربي يحصل على جائزة نوبل في الأدب.</p>
+                <button class="details-btn" data-title="نجيب محفوظ"
+                    data-content="وُلد نجيب محفوظ في القاهرة عام 1911. درس الفلسفة في جامعة القاهرة، وقدم أعمالاً أدبية مهمة مثل الثلاثية وزقاق المدق وأولاد حارتنا. تناولت رواياته المجتمع المصري وتغيراته. حصل على جائزة نوبل في الأدب عام 1988، وتوفي عام 2006.">
+                    اقرأ السيرة كاملة ←
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/M_Yacoub.JPG?width=900"
+                 alt="صورة شخصية للدكتور مجدي يعقوب" loading="lazy">
+            <div class="card-content">
+                <h3>الدكتور مجدي يعقوب</h3>
+                <p>جراح قلب مصري عالمي ساهم في تطوير جراحات القلب وزراعة الأعضاء.</p>
+                <button class="details-btn" data-title="الدكتور مجدي يعقوب"
+                    data-content="وُلد مجدي يعقوب في مصر عام 1935. درس الطب في جامعة القاهرة، ثم انتقل إلى المملكة المتحدة لاستكمال مسيرته الطبية. أصبح من أبرز جراحي القلب في العالم، وأسّس مؤسسة مجدي يعقوب لأمراض وأبحاث القلب، وارتبط اسمه بمركز أسوان للقلب.">
+                    اقرأ السيرة كاملة ←
+                </button>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+
+<!-- ================= التاريخ ================= -->
+<section class="category-section" id="history">
+
+    <div class="section-heading">
+        <div>
+            <span class="section-label">HISTORY OF EGYPT</span>
+            <h2>التاريخ المصري عبر العصور</h2>
+            <p>رحلة زمنية من نشأة الحضارة المصرية إلى العصر الحديث.</p>
+        </div>
+        <span class="heading-icon">𓂀</span>
+    </div>
+
+    <div class="history-banner">
+        <div>
+            <h3>آلاف السنين من الحضارة</h3>
+            <p>
+                شهدت مصر تطوراً حضارياً متواصلاً،
+                من المجتمعات الزراعية المبكرة إلى قيام الدولة المصرية القديمة،
+                ثم العصور اليونانية والرومانية والقبطية والإسلامية
+                وصولاً إلى الدولة الحديثة.
+            </p>
+        </div>
+    </div>
+
+    <div class="cards">
+
+        <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/All_Gizah_Pyramids.jpg?width=900"
+                 alt="أهرامات الجيزة من آثار مصر القديمة" loading="lazy">
+            <div class="card-content">
+                <h3>مصر القديمة</h3>
+                <p>نشأت الدولة المصرية القديمة وتطورت فيها الكتابة والعمارة والفنون والإدارة.</p>
+                <button class="details-btn" data-title="مصر القديمة"
+                    data-content="تعود جذور الحضارة المصرية إلى مجتمعات زراعية استقرت حول نهر النيل. ومع توحيد البلاد في أواخر الألف الرابع قبل الميلاد تقريباً، ظهرت الدولة المصرية المبكرة. شهدت الدولة القديمة بناء الأهرامات، وازدهرت العمارة والنحت والكتابة الهيروغليفية.">
+                    اكتشف العصر ←
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Alexandria_Pompey%27s_Pillar.JPG?width=900"
+                 alt="عمود السواري بالإسكندرية من العصر الروماني" loading="lazy">
+            <div class="card-content">
+                <h3>العصر البطلمي والروماني</h3>
+                <p>مرحلة شهدت تفاعل الحضارة المصرية مع الثقافتين اليونانية والرومانية.</p>
+                <button class="details-btn" data-title="العصر البطلمي والروماني"
+                    data-content="بدأ العصر البطلمي بعد دخول الإسكندر الأكبر مصر عام 332 قبل الميلاد. أصبحت الإسكندرية مركزاً مهماً للعلم والثقافة والتجارة. وفي عام 30 قبل الميلاد أصبحت مصر ولاية رومانية بعد انتهاء حكم كليوباترا السابعة.">
+                    اكتشف العصر ←
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Muizz_Street.jpg?width=900"
+                 alt="شارع المعز بالقاهرة التاريخية" loading="lazy">
+            <div class="card-content">
+                <h3>العصر الإسلامي</h3>
+                <p>شهدت مصر تأسيس مدن جديدة وازدهار العمارة والعلوم والتجارة.</p>
+                <button class="details-btn" data-title="العصر الإسلامي في مصر"
+                    data-content="دخل المسلمون مصر في القرن السابع الميلادي بقيادة عمرو بن العاص. تأسست مدينة الفسطاط، ثم تعاقبت دول إسلامية مثل الطولونية والإخشيدية والفاطمية والأيوبية والمملوكية. تركت هذه العصور آثاراً معمارية بارزة مثل جامع ابن طولون والجامع الأزهر وقلعة صلاح الدين.">
+                    اكتشف العصر ←
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Sultan_mohemmed_ali.png?width=900"
+                 alt="صورة تاريخية لمحمد علي باشا" loading="lazy">
+            <div class="card-content">
+                <h3>عصر محمد علي</h3>
+                <p>مرحلة شهدت تحديث مؤسسات الدولة والتعليم والجيش والصناعة.</p>
+                <button class="details-btn" data-title="عصر محمد علي"
+                    data-content="تولى محمد علي حكم مصر عام 1805. عمل على إعادة تنظيم الجيش والإدارة، واهتم بالتعليم والبعثات العلمية والصناعة والري والزراعة. شهدت هذه الفترة تأسيس مدارس حديثة وإرسال بعثات إلى أوروبا.">
+                    اكتشف العصر ←
+                </button>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+
+<!-- ================= السياحة ================= -->
+<section class="category-section" id="tourism">
+
+    <div class="section-heading">
+        <div>
+            <span class="section-label">DISCOVER EGYPT</span>
+            <h2>اكتشف جمال مصر السياحي</h2>
+            <p>من المعابد القديمة إلى الشواطئ والواحات والمحميات الطبيعية.</p>
+        </div>
+        <span class="heading-icon">⌖</span>
+    </div>
+
+    <div class="cards">
+
+        <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Great_Sphinx_of_Giza_May_2015.JPG?width=900"
+                 alt="تمثال أبو الهول بمنطقة أهرامات الجيزة" loading="lazy">
+            <div class="card-content">
+                <h3>أهرامات الجيزة وأبو الهول</h3>
+                <p>واحدة من أشهر مجموعات الآثار في العالم.</p>
+                <button class="details-btn" data-title="أهرامات الجيزة وأبو الهول"
+                    data-content="تقع أهرامات الجيزة على هضبة الجيزة بالقرب من القاهرة. تضم المجموعة ثلاثة أهرامات رئيسية: هرم خوفو وهرم خفرع وهرم منقرع. ويُعد هرم خوفو العجيبة الوحيدة الباقية من عجائب العالم القديم السبع.">
+                    اكتشف المكان ←
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Siwa_oasis.jpg?width=900"
+                 alt="مناظر طبيعية من واحة سيوة" loading="lazy">
+            <div class="card-content">
+                <h3>واحة سيوة</h3>
+                <p>واحة صحراوية تتميز بالعيون الطبيعية والبحيرات المالحة والتراث المحلي.</p>
+                <button class="details-btn" data-title="واحة سيوة"
+                    data-content="تقع واحة سيوة في الصحراء الغربية بالقرب من الحدود الليبية. تشتهر بالبحيرات المالحة والعيون الطبيعية وبساتين النخيل والزيتون. وتضم آثاراً تاريخية مثل معبد آمون وقلعة شالي القديمة.">
+                    اكتشف المكان ←
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Coral_reefs_in_the_Red_Sea.jpg?width=900"
+                 alt="الشعاب المرجانية في البحر الأحمر" loading="lazy">
+            <div class="card-content">
+                <h3>البحر الأحمر</h3>
+                <p>من أشهر مناطق الغوص والأنشطة البحرية والشعاب المرجانية في مصر.</p>
+                <button class="details-btn" data-title="السياحة في البحر الأحمر"
+                    data-content="يمتد ساحل البحر الأحمر المصري على مناطق سياحية مهمة مثل الغردقة وسفاجا والقصير ومرسى علم. تشتهر المنطقة بالشعاب المرجانية والتنوع البحري ومواقع الغوص والرياضات المائية.">
+                    اكتشف المكان ←
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Templo_de_Karnak,_Luxor,_Egipto,_2022-04-03,_DD_155.jpg?width=900"
+                 alt="أعمدة معبد الكرنك في الأقصر" loading="lazy">
+            <div class="card-content">
+                <h3>الأقصر وأسوان</h3>
+                <p>مناطق غنية بالمعابد والمقابر الملكية والآثار المصرية القديمة.</p>
+                <button class="details-btn" data-title="الأقصر وأسوان"
+                    data-content="تضم الأقصر معابد الكرنك والأقصر ووادي الملوك ومعبد حتشبسوت. أما أسوان فتشتهر بمعبد فيلة والسد العالي والمسلة الناقصة ومتحف النوبة.">
+                    اكتشف المكان ←
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Muizz_Street.jpg?width=900"
+                 alt="المباني التاريخية في شارع المعز بالقاهرة" loading="lazy">
+            <div class="card-content">
+                <h3>القاهرة التاريخية</h3>
+                <p>مدينة تجمع بين الآثار الإسلامية والقبطية والمتاحف والأسواق التراثية.</p>
+                <button class="details-btn" data-title="القاهرة التاريخية"
+                    data-content="تضم القاهرة التاريخية مجموعة كبيرة من المعالم، مثل شارع المعز والجامع الأزهر وقلعة صلاح الدين ومسجد السلطان حسن. وفي منطقة مصر القديمة توجد الكنيسة المعلقة وكنيسة أبي سرجة ومتحف الحضارة.">
+                    اكتشف المكان ←
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Saint_Catherine_Sinai.jpg?width=900"
+                 alt="منطقة سانت كاترين في جنوب سيناء" loading="lazy">
+            <div class="card-content">
+                <h3>جنوب سيناء وسانت كاترين</h3>
+                <p>جبال ومناطق طبيعية وشواطئ ومعالم دينية وتاريخية مميزة.</p>
+                <button class="details-btn" data-title="جنوب سيناء"
+                    data-content="تتميز جنوب سيناء بتنوع بيئتها الطبيعية، من جبال سانت كاترين إلى شواطئ دهب وشرم الشيخ. وتضم منطقة سانت كاترين ديراً تاريخياً، كما توجد محمية رأس محمد التي تشتهر بالشعاب المرجانية والحياة البحرية.">
+                    اكتشف المكان ←
+                </button>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+
+<!-- ================= المأكولات ================= -->
+<section class="category-section" id="food">
+
+    <div class="section-heading">
+        <div>
+            <span class="section-label">EGYPTIAN CUISINE</span>
+            <h2>موسوعة المأكولات المصرية</h2>
+            <p>تعرف على الأكلات الشعبية ومكوناتها وتراثها.</p>
+        </div>
+        <span class="heading-icon">♨</span>
+    </div>
+
+    <div class="cards">
+
+        <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Egyptian_Koshari.jpg?width=900"
+                 alt="طبق الكشري المصري" loading="lazy">
+            <div class="card-content">
+                <h3>الكشري المصري</h3>
+                <p>طبق شعبي يجمع الأرز والعدس والمكرونة والحمص والبصل والصلصة.</p>
+                <button class="details-btn" data-title="الكشري المصري"
+                    data-content="الكشري من أشهر الأطباق الشعبية في مصر. يتكون عادة من الأرز والعدس والمكرونة والحمص، ويقدم مع صلصة الطماطم والبصل المحمر والخل والثوم.">
+                    اكتشف المكونات ←
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Ful_medames.jpg?width=900"
+                 alt="طبق الفول المدمس المصري" loading="lazy">
+            <div class="card-content">
+                <h3>الفول المدمس</h3>
+                <p>من أشهر وجبات الإفطار المصرية ويقدم بطرق مختلفة.</p>
+                <button class="details-btn" data-title="الفول المدمس"
+                    data-content="الفول المدمس من الأكلات الأساسية في المطبخ المصري. يُطهى الفول ببطء، ثم يُقدم مع الزيت والليمون والكمون والطحينة أو الخضروات حسب الرغبة.">
+                    اكتشف المكونات ←
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Egyptian_cuisine_-_Mahshi.jpg?width=900"
+                 alt="المحشي المصري بالخضروات والأرز" loading="lazy">
+            <div class="card-content">
+                <h3>المحشي المصري</h3>
+                <p>أكلة مصرية تقليدية تشتهر بتنوع الخضروات المستخدمة فيها.</p>
+                <button class="details-btn" data-title="المحشي المصري"
+                    data-content="يُحضّر المحشي باستخدام خضروات مثل الكوسة والباذنجان والفلفل وورق العنب والكرنب. وتحشى بالأرز والخضرة والطماطم والتوابل، ثم تُطهى حتى تنضج.">
+                    اكتشف المكونات ←
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Egyptian-feteer.jpg?width=900"
+                 alt="الفطير المشلتت المصري" loading="lazy">
+            <div class="card-content">
+                <h3>الفطير المشلتت</h3>
+                <p>من أشهر المخبوزات المصرية التقليدية.</p>
+                <button class="details-btn" data-title="الفطير المشلتت"
+                    data-content="الفطير المشلتت من المخبوزات المصرية القديمة، ويُحضّر من طبقات رقيقة من العجين مع السمن. ويقدم غالباً مع العسل الأسود أو العسل الأبيض أو الجبن.">
+                    اكتشف المكونات ←
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Om_Ali_Dessert.jpg?width=900"
+                 alt="حلوى أم علي المصرية بالمكسرات" loading="lazy">
+            <div class="card-content">
+                <h3>أم علي</h3>
+                <p>حلوى مصرية شهيرة تقدم ساخنة وتتميز بطعمها الغني.</p>
+                <button class="details-btn" data-title="حلوى أم علي"
+                    data-content="أم علي من أشهر الحلويات المصرية. تُحضّر عادة من رقائق العجين أو المخبوزات مع الحليب والسكر والمكسرات والزبيب، ثم تدخل الفرن حتى يصبح سطحها ذهبياً.">
+                    اكتشف المكونات ←
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/KONAFA.JPG?width=900"
+                 alt="حلوى الكنافة المصرية" loading="lazy">
+            <div class="card-content">
+                <h3>الكنافة</h3>
+                <p>حلوى شرقية شهيرة لها مكانة خاصة في المناسبات المصرية.</p>
+                <button class="details-btn" data-title="الكنافة"
+                    data-content="الكنافة من الحلويات المعروفة في مصر، وتتكون من خيوط عجين رفيعة تُحشى أو تُقدم سادة، وتُخبز بالسمن ثم تُسقى بالشربات. وتوجد أنواع متعددة منها الكنافة بالمكسرات والقشطة.">
+                    اكتشف المكونات ←
+                </button>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+
+<!-- ================= المشروعات ================= -->
+<section class="category-section" id="projects">
+
+    <div class="section-heading">
+        <div>
+            <span class="section-label">NATIONAL PROJECTS</span>
+            <h2>المشروعات القومية في مصر</h2>
+            <p>مشروعات ساهمت في تطوير البنية التحتية والاقتصاد والخدمات.</p>
+        </div>
+        <span class="heading-icon">⌂</span>
+    </div>
+
+    <div class="cards">
+
+        <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Egyptian_tank_crosses_the_Suez_Canal.png?width=900"
+                 alt="قناة السويس أثناء عبور القوات المصرية عام 1973" loading="lazy">
+            <div class="card-content">
+                <h3>قناة السويس</h3>
+                <p>ممر ملاحي عالمي يربط بين البحر المتوسط والبحر الأحمر.</p>
+                <button class="details-btn" data-title="قناة السويس"
+                    data-content="افتُتحت قناة السويس للملاحة عام 1869، وتُعد من أهم الممرات المائية في العالم. تربط بين البحر المتوسط والبحر الأحمر، وتختصر مسافة الرحلات البحرية بين أوروبا وآسيا.">
+                    اكتشف المشروع ←
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Aswan_High_Dam.jpg?width=900"
+                 alt="السد العالي في أسوان" loading="lazy">
+            <div class="card-content">
+                <h3>السد العالي</h3>
+                <p>مشروع هندسي كبير لتنظيم مياه النيل وتوليد الكهرباء.</p>
+                <button class="details-btn" data-title="السد العالي"
+                    data-content="يقع السد العالي جنوب مدينة أسوان، وبدأ إنشاؤه في ستينيات القرن العشرين. ساهم في تنظيم مياه نهر النيل والحد من آثار الفيضانات والجفاف، كما ساعد في توليد الطاقة الكهربائية وتوفير المياه للزراعة.">
+                    اكتشف المشروع ←
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=900"
+                 alt="مبانٍ إدارية حديثة وناطحات سحاب" loading="lazy">
+            <div class="card-content">
+                <h3>العاصمة الإدارية الجديدة</h3>
+                <p>مدينة جديدة تضم مؤسسات حكومية ومناطق سكنية وخدمية.</p>
+                <button class="details-btn" data-title="العاصمة الإدارية الجديدة"
+                    data-content="العاصمة الإدارية الجديدة مشروع عمراني يقع شرق القاهرة. يضم مقار حكومية ومناطق سكنية وتجارية وثقافية، ويهدف إلى دعم التوسع العمراني وتطوير الخدمات والمرافق.">
+                    اكتشف المشروع ←
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=900"
+                 alt="أراضٍ زراعية خضراء" loading="lazy">
+            <div class="card-content">
+                <h3>التوسع الزراعي</h3>
+                <p>مشروعات لاستصلاح الأراضي وزيادة الرقعة الزراعية.</p>
+                <button class="details-btn" data-title="مشروعات التوسع الزراعي"
+                    data-content="تعمل مشروعات التوسع الزراعي على استصلاح الأراضي وزيادة المساحات المزروعة، وتحسين نظم الري والإنتاج الزراعي، ودعم الأمن الغذائي وتوفير فرص العمل.">
+                    اكتشف المشروع ←
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://images.unsplash.com/photo-1473341304170-971dccb5ac1e?w=900"
+                 alt="توربينات توليد الطاقة" loading="lazy">
+            <div class="card-content">
+                <h3>مشروعات الطاقة</h3>
+                <p>تطوير مصادر الطاقة التقليدية والمتجددة في مصر.</p>
+                <button class="details-btn" data-title="مشروعات الطاقة"
+                    data-content="تشمل مشروعات الطاقة في مصر محطات الكهرباء ومشروعات الطاقة الشمسية وطاقة الرياح. وتهدف إلى تنويع مصادر الطاقة وزيادة القدرة الإنتاجية وتحسين كفاءة الشبكة الكهربائية.">
+                    اكتشف المشروع ←
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=900"
+                 alt="شبكة طرق وكباري داخل مدينة" loading="lazy">
+            <div class="card-content">
+                <h3>الطرق والكباري</h3>
+                <p>تطوير شبكات الطرق لربط المدن والمناطق المختلفة.</p>
+                <button class="details-btn" data-title="مشروعات الطرق والكباري"
+                    data-content="تتضمن مشروعات الطرق والكباري إنشاء طرق جديدة وتطوير المحاور والأنفاق والكباري. وتهدف إلى تحسين حركة النقل وتقليل زمن الرحلات وربط المناطق العمرانية والصناعية.">
+                    اكتشف المشروع ←
+                </button>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+
+<!-- ================= الأحداث الوطنية ================= -->
+<section class="category-section" id="revolutions">
+
+    <div class="section-heading">
+        <div>
+            <span class="section-label">EGYPTIAN HISTORY</span>
+            <h2>الثورات والأحداث الوطنية</h2>
+            <p>محطات مهمة أثرت في تاريخ مصر الحديث.</p>
+        </div>
+        <span class="heading-icon">⚑</span>
+    </div>
+
+    <div class="cards">
+
+        <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Cairo-Demonstrations1919.jpg?width=900"
+                 alt="مظاهرات القاهرة خلال ثورة 1919" loading="lazy">
+            <div class="card-content">
+                <h3>ثورة 1919</h3>
+                <p>حركة وطنية واسعة طالبت بالاستقلال وإنهاء الاحتلال البريطاني.</p>
+                <button class="details-btn" data-title="ثورة 1919"
+                    data-content="اندلعت ثورة 1919 عقب نفي سعد زغلول ورفاقه. شاركت فيها فئات واسعة من المجتمع المصري، وأصبحت محطة مهمة في الحركة الوطنية المطالبة بالاستقلال. ساهمت الثورة في تغيير الحياة السياسية والدستورية في مصر.">
+                    اكتشف الحدث ←
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/%D8%AB%D9%88%D8%B1%D8%A9_52.jpg?width=900"
+                 alt="صورة تاريخية لمجموعة الضباط الأحرار عام 1952" loading="lazy">
+            <div class="card-content">
+                <h3>ثورة 23 يوليو 1952</h3>
+                <p>حدث سياسي مهم أدى إلى نهاية الحكم الملكي وقيام الجمهورية.</p>
+                <button class="details-btn" data-title="ثورة 23 يوليو 1952"
+                    data-content="قامت حركة 23 يوليو عام 1952 بقيادة مجموعة من الضباط عُرفوا باسم الضباط الأحرار. ترتب عليها إنهاء النظام الملكي وإعلان الجمهورية عام 1953، وبدأت بعدها تغييرات سياسية واقتصادية واجتماعية كبيرة في مصر.">
+                    اكتشف الحدث ←
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Gamal_Abd_El-Nasser-1956.png?width=900"
+                 alt="الرئيس جمال عبد الناصر في فترة الخمسينيات" loading="lazy">
+            <div class="card-content">
+                <h3>تأميم قناة السويس</h3>
+                <p>قرار تاريخي اتُخذ عام 1956 وأصبح محطة بارزة في تاريخ مصر.</p>
+                <button class="details-btn" data-title="تأميم قناة السويس"
+                    data-content="أعلن الرئيس جمال عبد الناصر تأميم شركة قناة السويس في 26 يوليو 1956. أصبح القرار من الأحداث المهمة في تاريخ مصر الحديث، وأدى إلى أزمة السويس عام 1956.">
+                    اكتشف الحدث ←
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Egyptian_tank_crosses_the_Suez_Canal.png?width=900"
+                 alt="عبور القوات المصرية قناة السويس خلال حرب أكتوبر 1973" loading="lazy">
+            <div class="card-content">
+                <h3>حرب أكتوبر 1973</h3>
+                <p>محطة تاريخية في الصراع العربي الإسرائيلي واستعادة الثقة الوطنية.</p>
+                <button class="details-btn" data-title="حرب أكتوبر 1973"
+                    data-content="بدأت حرب أكتوبر في السادس من أكتوبر عام 1973، وشاركت فيها القوات المسلحة المصرية لاستعادة الأراضي المصرية التي احتلت عام 1967. أصبحت الحرب حدثاً محورياً في التاريخ المصري الحديث، ومهدت الطريق لمفاوضات سياسية لاحقة.">
+                    اكتشف الحدث ←
+                </button>
+            </div>
+        </article>
+
+        <article class="card">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/25_of_January_Revolution.jpg?width=900"
+                 alt="متظاهر يرفع علم مصر خلال أحداث يناير 2011" loading="lazy">
+            <div class="card-content">
+                <h3>أحداث يناير 2011</h3>
+                <p>مرحلة مهمة شهدت تغيرات سياسية واجتماعية في مصر.</p>
+                <button class="details-btn" data-title="أحداث يناير 2011"
+                    data-content="شهدت مصر في يناير 2011 احتجاجات واسعة في عدد من المحافظات، وارتبطت بمطالب سياسية واجتماعية واقتصادية. أدت الأحداث إلى تنحي الرئيس حسني مبارك في 11 فبراير 2011، ودخلت البلاد بعدها مرحلة انتقالية شهدت تغيرات سياسية كبيرة.">
+                    اكتشف الحدث ←
+                </button>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+
+<!-- ================= EGYPT MAP ================= -->
+<section class="category-section map-section" id="egyptMap">
+
+    <div class="section-heading">
+        <div>
+            <span class="section-label">EXPLORE EGYPT</span>
+            <h2>اكتشف مصر على الخريطة</h2>
+            <p>اختر منطقة للتعرف على أبرز الأماكن والمعالم الموجودة بها.</p>
+        </div>
+        <span class="heading-icon">⌖</span>
+    </div>
+
+    <div class="map-container">
+
+        <div class="egypt-map" aria-label="مناطق مصر التفاعلية">
+
+            <button class="map-region" type="button"
+                    data-region="القاهرة والدلتا"
+                    data-info="تضم القاهرة والجيزة والقليوبية ومدن الدلتا، وتتميز بالمتاحف والمعالم التاريخية والمراكز الثقافية.">
+                القاهرة والدلتا
+            </button>
+
+            <button class="map-region" type="button"
+                    data-region="الساحل الشمالي"
+                    data-info="تشتهر مدن الساحل الشمالي بالشواطئ والمناظر الطبيعية على ساحل البحر المتوسط.">
+                الساحل الشمالي
+            </button>
+
+            <button class="map-region" type="button"
+                    data-region="الصحراء الغربية"
+                    data-info="تضم الواحات المصرية مثل سيوة والبحرية والفرافرة، وتتميز بالطبيعة الصحراوية والعيون والبحيرات.">
+                الصحراء الغربية
+            </button>
+
+            <button class="map-region" type="button"
+                    data-region="سيناء"
+                    data-info="تضم سيناء مناطق طبيعية وسياحية مهمة مثل سانت كاترين ودهب وشرم الشيخ ومحمية رأس محمد.">
+                سيناء
+            </button>
+
+            <button class="map-region" type="button"
+                    data-region="البحر الأحمر"
+                    data-info="تضم الغردقة وسفاجا والقصير ومرسى علم، وتشتهر بالشعاب المرجانية والأنشطة البحرية.">
+                البحر الأحمر
+            </button>
+
+            <button class="map-region" type="button"
+                    data-region="جنوب مصر"
+                    data-info="تضم الأقصر وأسوان وأبو سمبل، وتشتهر بالمعابد والآثار المصرية القديمة ونهر النيل.">
+                جنوب مصر
+            </button>
+
+        </div>
+
+        <div class="map-info" id="mapInfo" aria-live="polite">
+            <h3 id="mapRegionTitle">اختر منطقة من الخريطة</h3>
+            <p id="mapRegionText">ستظهر هنا معلومات عن المنطقة التي تختارها.</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= TIMELINE ================= -->
+<section class="category-section timeline-section" id="timeline">
+
+    <div class="section-heading">
+        <div>
+            <span class="section-label">TIMELINE</span>
+            <h2>الخط الزمني لتاريخ مصر</h2>
+            <p>محطات مختارة من تاريخ الحضارة المصرية عبر العصور.</p>
+        </div>
+        <span class="heading-icon">⌛</span>
+    </div>
+
+    <div class="timeline">
+
+        <article class="timeline-item">
+            <span class="timeline-date">حوالي 3100 ق.م</span>
+            <div class="timeline-content">
+                <h3>توحيد مصر</h3>
+                <p>بداية الدولة المصرية الموحدة وبناء مؤسسات الحكم المبكرة.</p>
+            </div>
+        </article>
+
+        <article class="timeline-item">
+            <span class="timeline-date">حوالي 2600 ق.م</span>
+            <div class="timeline-content">
+                <h3>عصر بناء الأهرامات</h3>
+                <p>ازدهار العمارة الملكية وبناء أهرامات الجيزة.</p>
+            </div>
+        </article>
+
+        <article class="timeline-item">
+            <span class="timeline-date">332 ق.م</span>
+            <div class="timeline-content">
+                <h3>دخول الإسكندر الأكبر مصر</h3>
+                <p>بداية مرحلة جديدة من التفاعل الثقافي في تاريخ مصر.</p>
+            </div>
+        </article>
+
+        <article class="timeline-item">
+            <span class="timeline-date">641 م</span>
+            <div class="timeline-content">
+                <h3>بداية العصر الإسلامي</h3>
+                <p>دخول المسلمين مصر وتأسيس مدينة الفسطاط.</p>
+            </div>
+        </article>
+
+        <article class="timeline-item">
+            <span class="timeline-date">1805 م</span>
+            <div class="timeline-content">
+                <h3>تولي محمد علي الحكم</h3>
+                <p>بداية مرحلة من التحديث الإداري والعسكري والتعليمي.</p>
+            </div>
+        </article>
+
+        <article class="timeline-item">
+            <span class="timeline-date">1869 م</span>
+            <div class="timeline-content">
+                <h3>افتتاح قناة السويس</h3>
+                <p>افتتاح الممر الملاحي الذي يربط البحر المتوسط بالبحر الأحمر.</p>
+            </div>
+        </article>
+
+        <article class="timeline-item">
+            <span class="timeline-date">1919 م</span>
+            <div class="timeline-content">
+                <h3>ثورة 1919</h3>
+                <p>حركة وطنية واسعة للمطالبة بالاستقلال.</p>
+            </div>
+        </article>
+
+        <article class="timeline-item">
+            <span class="timeline-date">1952 م</span>
+            <div class="timeline-content">
+                <h3>ثورة يوليو</h3>
+                <p>نهاية النظام الملكي وبداية قيام الجمهورية.</p>
+            </div>
+        </article>
+
+        <article class="timeline-item">
+            <span class="timeline-date">1973 م</span>
+            <div class="timeline-content">
+                <h3>حرب أكتوبر</h3>
+                <p>حدث محوري في تاريخ مصر الحديث.</p>
+            </div>
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- ================= DAILY HISTORY ================= -->
+<section class="category-section daily-history-section" id="dailyHistory">
+
+    <div class="section-heading">
+        <div>
+            <span class="section-label">ON THIS DAY</span>
+            <h2>حدث في مثل هذا اليوم</h2>
+            <p>اكتشف حدثاً من التاريخ المصري مرتبطاً بتاريخ اليوم.</p>
+        </div>
+        <span class="heading-icon">📅</span>
+    </div>
+
+    <div class="daily-history-box">
+
+        <div class="daily-history-date">
+            <span>تاريخ اليوم</span>
+            <h3 id="todayDate">جاري تحميل التاريخ...</h3>
+        </div>
+
+        <div class="daily-history-content">
+            <span class="daily-history-label">من ذاكرة التاريخ المصري</span>
+            <h3 id="dailyEventTitle">جاري تحميل الحدث...</h3>
+            <p id="dailyEventText">
+                ستظهر هنا معلومات عن حدث تاريخي وقع في مثل هذا اليوم.
+            </p>
+            <span id="dailyEventYear" class="daily-event-year"></span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= COMPARISON ================= -->
+<section class="category-section comparison-section" id="comparison">
+
+    <div class="section-heading">
+        <div>
+            <span class="section-label">COMPARE ANCIENT MONUMENTS</span>
+            <h2>قارن بين الآثار المصرية</h2>
+            <p>اختر أثرين واكتشف أوجه التشابه والاختلاف بينهما.</p>
+        </div>
+        <span class="heading-icon">⚖</span>
+    </div>
+
+    <div class="comparison-box">
+
+        <div class="comparison-selectors">
+
+            <div class="comparison-field">
+                <label for="monumentOne">الأثر الأول</label>
+                <select id="monumentOne">
+                    <option value="khufu">هرم خوفو</option>
+                    <option value="kefren">هرم خفرع</option>
+                    <option value="menkaure">هرم منقرع</option>
+                    <option value="abuSimbel">معبد أبو سمبل</option>
+                    <option value="karnak">معبد الكرنك</option>
+                    <option value="hatshepsut">معبد حتشبسوت</option>
+                </select>
+            </div>
+
+            <div class="comparison-field">
+                <label for="monumentTwo">الأثر الثاني</label>
+                <select id="monumentTwo">
+                    <option value="abuSimbel">معبد أبو سمبل</option>
+                    <option value="khufu">هرم خوفو</option>
+                    <option value="kefren">هرم خفرع</option>
+                    <option value="menkaure">هرم منقرع</option>
+                    <option value="karnak">معبد الكرنك</option>
+                    <option value="hatshepsut">معبد حتشبسوت</option>
+                </select>
+            </div>
+
+        </div>
+
+        <button class="main-btn" id="compareMonuments" type="button">
+            ابدأ المقارنة
+        </button>
+
+        <div class="comparison-results" id="comparisonResults" aria-live="polite">
+
+            <div class="comparison-placeholder">
+                <span>⚖</span>
+                <h3>اكتشف الفرق بين الآثار</h3>
+                <p>اختر أثرين ثم اضغط على زر المقارنة لعرض التفاصيل.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= PHARAONIC SYMBOLS ================= -->
+<section class="category-section symbols-section" id="symbols">
+
+    <div class="section-heading">
+        <div>
+            <span class="section-label">ANCIENT EGYPTIAN SYMBOLS</span>
+            <h2>موسوعة الرموز الفرعونية</h2>
+            <p>تعرف على أشهر الرموز في الحضارة المصرية القديمة ومعانيها.</p>
+        </div>
+        <span class="heading-icon">𓂀</span>
+    </div>
+
+    <div class="symbols-grid">
+
+        <article class="symbol-card">
+            <div class="symbol-icon">𓋹</div>
+            <h3>مفتاح الحياة (عنخ)</h3>
+            <p>يرمز إلى الحياة، وكان يظهر كثيراً في النقوش والمناظر الدينية المصرية القديمة.</p>
+            <button class="details-btn"
+                    data-title="مفتاح الحياة (عنخ)"
+                    data-content="يُعرف هذا الرمز باسم عنخ، وهو من أشهر الرموز المصرية القديمة. ارتبط بمعاني الحياة والوجود والحياة الأبدية، وكثيراً ما ظهر في أيدي الآلهة والملوك في النقوش والتماثيل.">
+                اعرف المزيد ←
+            </button>
+        </article>
+
+        <article class="symbol-card">
+            <div class="symbol-icon">𓂀</div>
+            <h3>عين حورس</h3>
+            <p>رمز ارتبط بالحماية والصحة والسلامة في المعتقدات المصرية القديمة.</p>
+            <button class="details-btn"
+                    data-title="عين حورس"
+                    data-content="عين حورس، المعروفة أيضاً باسم وجات، رمز مصري قديم ارتبط بالحماية والشفاء والسلامة. ظهرت على التمائم وبعض الأدوات الجنائزية، واستخدمها المصريون القدماء اعتقاداً بأنها توفر الحماية.">
+                اعرف المزيد ←
+            </button>
+        </article>
+
+        <article class="symbol-card">
+            <div class="symbol-icon">𓆣</div>
+            <h3>الجعران</h3>
+            <p>ارتبط بالتجدد والبعث ودورة الشمس في المعتقدات المصرية القديمة.</p>
+            <button class="details-btn"
+                    data-title="الجعران"
+                    data-content="اتخذ المصريون القدماء من الجعران رمزاً للتجدد والبعث، وربطوه بالإله خبري الذي ارتبط بشروق الشمس وتجددها. صُنعت منه تمائم وأختام وقطع زخرفية كثيرة.">
+                اعرف المزيد ←
+            </button>
+        </article>
+
+        <article class="symbol-card">
+            <div class="symbol-icon">𓊽</div>
+            <h3>عمود الجد</h3>
+            <p>رمز ارتبط بالثبات والاستقرار، وارتبط بالإله أوزيريس.</p>
+            <button class="details-btn"
+                    data-title="عمود الجد"
+                    data-content="عمود الجد من الرموز المصرية القديمة التي ارتبطت بالثبات والاستقرار. ارتبط في المعتقدات الدينية بالإله أوزيريس، وظهر في النقوش والتمائم والمناظر الدينية.">
+                اعرف المزيد ←
+            </button>
+        </article>
+
+        <article class="symbol-card">
+            <div class="symbol-icon">𓅃</div>
+            <h3>الصقر</h3>
+            <p>ارتبط بالإله حورس وبالملكية والحماية في مصر القديمة.</p>
+            <button class="details-btn"
+                    data-title="رمز الصقر"
+                    data-content="ارتبط الصقر بالإله حورس، وكان رمزاً مهماً في الديانة المصرية القديمة. ظهر في صور فنية وتماثيل ونقوش عديدة، كما ارتبط بالملكية والحماية والسماء.">
+                اعرف المزيد ←
+            </button>
+        </article>
+
+        <article class="symbol-card">
+            <div class="symbol-icon">𓇳</div>
+            <h3>قرص الشمس</h3>
+            <p>يرمز إلى الشمس والنور، وارتبط بعدد من المعبودات الشمسية.</p>
+            <button class="details-btn"
+                    data-title="قرص الشمس"
+                    data-content="كان قرص الشمس من الرموز المهمة في مصر القديمة، وارتبط بالإله رع وبمفاهيم النور والخلق وتجدد الحياة. ظهر في النقوش والمناظر الدينية وعلى تيجان بعض المعبودات.">
+                اعرف المزيد ←
+            </button>
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- ================= GALLERY ================= -->
+<section class="category-section gallery-section" id="gallery">
+
+    <div class="section-heading">
+        <div>
+            <span class="section-label">PHOTO GALLERY</span>
+            <h2>معرض الصور</h2>
+            <p>مجموعة من الصور التي تعرض جوانب من الحضارة المصرية.</p>
+        </div>
+        <span class="heading-icon">▧</span>
+    </div>
+
+    <div class="gallery-grid">
+
+        <button class="gallery-item" type="button"
+                data-image="https://commons.wikimedia.org/wiki/Special:FilePath/All_Gizah_Pyramids.jpg?width=1200"
+                data-caption="أهرامات الجيزة">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/All_Gizah_Pyramids.jpg?width=600"
+                 alt="أهرامات الجيزة" loading="lazy">
+            <span>أهرامات الجيزة</span>
+        </button>
+
+        <button class="gallery-item" type="button"
+                data-image="https://commons.wikimedia.org/wiki/Special:FilePath/Templo_de_Rams%C3%A9s_II,_Abu_Simbel,_Egipto,_2022-04-02,_DD_03.jpg?width=1200"
+                data-caption="معبد أبو سمبل">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Templo_de_Rams%C3%A9s_II,_Abu_Simbel,_Egipto,_2022-04-02,_DD_03.jpg?width=600"
+                 alt="معبد أبو سمبل" loading="lazy">
+            <span>معبد أبو سمبل</span>
+        </button>
+
+        <button class="gallery-item" type="button"
+                data-image="https://commons.wikimedia.org/wiki/Special:FilePath/Templo_de_Karnak,_Luxor,_Egipto,_2022-04-03,_DD_155.jpg?width=1200"
+                data-caption="معبد الكرنك">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Templo_de_Karnak,_Luxor,_Egipto,_2022-04-03,_DD_155.jpg?width=600"
+                 alt="معبد الكرنك" loading="lazy">
+            <span>معبد الكرنك</span>
+        </button>
+
+        <button class="gallery-item" type="button"
+                data-image="https://commons.wikimedia.org/wiki/Special:FilePath/Muizz_Street.jpg?width=1200"
+                data-caption="شارع المعز">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Muizz_Street.jpg?width=600"
+                 alt="شارع المعز" loading="lazy">
+            <span>شارع المعز</span>
+        </button>
+
+        <button class="gallery-item" type="button"
+                data-image="https://commons.wikimedia.org/wiki/Special:FilePath/Siwa_oasis.jpg?width=1200"
+                data-caption="واحة سيوة">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Siwa_oasis.jpg?width=600"
+                 alt="واحة سيوة" loading="lazy">
+            <span>واحة سيوة</span>
+        </button>
+
+        <button class="gallery-item" type="button"
+                data-image="https://commons.wikimedia.org/wiki/Special:FilePath/Saint_Catherine_Sinai.jpg?width=1200"
+                data-caption="سانت كاترين">
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Saint_Catherine_Sinai.jpg?width=600"
+                 alt="سانت كاترين" loading="lazy">
+            <span>سانت كاترين</span>
+        </button>
+
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- ================= ABOUT ================= -->
+<section class="about-section" id="about">
+
+    <span class="section-label">ABOUT THE MUSEUM</span>
+
+    <h2>عن المتحف المصري الرقمي</h2>
+
+    <p>
+        المتحف المصري الرقمي مشروع معرفي يهدف إلى تقديم
+        محتوى تاريخي وثقافي وسياحي عن مصر بطريقة سهلة وتفاعلية.
+        يجمع الموقع معلومات عن الشخصيات التاريخية والمعالم
+        السياحية والمأكولات والمشروعات والأحداث الوطنية،
+        ليساعد الزائر على اكتشاف جوانب مختلفة من الحضارة المصرية.
+    </p>
+
+</section>
+
+
+<!-- ================= SOURCES ================= -->
+<section class="sources-section" id="sources">
+
+    <span class="section-label">REFERENCES</span>
+
+    <h2>مصادر ومراجع</h2>
+
+    <p>للمزيد من المعلومات يمكن الرجوع إلى المصادر التالية:</p>
+
+    <div class="source-links">
+
+        <a href="https://www.britannica.com/place/Egypt"
+           target="_blank" rel="noopener noreferrer">
+            Encyclopaedia Britannica
+        </a>
+
+        <a href="https://egymonuments.gov.eg/"
+           target="_blank" rel="noopener noreferrer">
+            وزارة السياحة والآثار المصرية
+        </a>
+
+        <a href="https://www.unesco.org/"
+           target="_blank" rel="noopener noreferrer">
+            UNESCO
+        </a>
+
+        <a href="https://www.nobelprize.org/"
+           target="_blank" rel="noopener noreferrer">
+            Nobel Prize
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= DETAILS MODAL ================= -->
+<div class="modal" id="detailsModal" aria-hidden="true">
+
+    <div class="modal-content" role="dialog" aria-modal="true"
+         aria-labelledby="modalTitle">
+
+        <button class="close-modal" id="closeModal"
+                type="button" aria-label="إغلاق">
+            ×
+        </button>
+
+        <h2 id="modalTitle">عنوان التفاصيل</h2>
+
+        <p id="modalText">محتوى التفاصيل سيظهر هنا.</p>
+
+        <div class="article-audio-controls">
+            <button id="speakArticle" class="tool-action" type="button">
+                🔊 استمع للمقال
+            </button>
+
+            <button id="stopArticleAudio" class="tool-action" type="button">
+                ■ إيقاف الصوت
+            </button>
+        </div>
+
+        <button class="main-btn" id="modalCloseButton" type="button">
+            إغلاق النافذة
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ================= GALLERY MODAL ================= -->
+<div class="gallery-modal" id="galleryModal" aria-hidden="true">
+
+    <div class="gallery-modal-content" role="dialog" aria-modal="true">
+
+        <button id="closeGallery" class="close-modal"
+                type="button" aria-label="إغلاق">×</button>
+
+        <img id="galleryModalImage" src="" alt="صورة مكبرة">
+
+        <p id="galleryCaption"></p>
+
+    </div>
+
+</div>
+
+
+<!-- ================= BACK TO TOP ================= -->
+<button id="backToTop" class="back-to-top"
+        type="button" aria-label="العودة إلى أعلى الصفحة">
+    ↑
+</button>
+
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+
+    <div class="footer-content">
+
+        <div class="footer-logo">
+            <span>𓂀</span>
+            <h3>المتحف المصري الرقمي</h3>
+            <p>رحلة عبر الزمن لاكتشاف عظمة مصر.</p>
+        </div>
+
+        <div class="footer-links">
+            <a href="#home">الرئيسية</a>
+            <a href="#figures">الشخصيات</a>
+            <a href="#history">التاريخ</a>
+            <a href="#tourism">السياحة</a>
+            <a href="#comparison">مقارنة الآثار</a>
+            <a href="#symbols">الرموز الفرعونية</a>
+            <a href="#about">عن المتحف</a>
+            <a href="#sources">المصادر</a>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>جميع الحقوق محفوظة © 2026 المتحف المصري الرقمي</p>
+    </div>
+
+</footer>
+
+</body>
+</html>
